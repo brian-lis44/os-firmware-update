@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "versionCode": 10000,
-  "forceUpdate": false,
-  "downloadUrl": "https://download.example.com/firmware-1.0.3.bin",
-  "sha256": "固件文件的SHA256校验值",
-  "releaseDate": "2026-12-19",
-  "changelog": "修复已知问题，优化网络稳定性"
+  "schema": 1,
+  "target": "esp32s3-4mb",
+  "version": "0.6.17",
+  "url": "https://os.zeroplusone.online/os/xiao-router-v0.6.17-s3-4mb-ota.bin",
+  "size": 1344352,
+  "sha256": "9bda907d396a7bf06a158a3af113b303b2e6683102e5b00d725eaf31c0e1253b",
+  "notes": "新增管理页检查更新、系统升级红点和一键升级，安装前校验固件版本、大小和 SHA-256。"
 }
