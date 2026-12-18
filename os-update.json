@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "esp32s3-4mb",
-  "version": "0.6.17",
-  "url": "https://os.zeroplusone.online/os/xiao-router-v0.6.17-s3-4mb-ota.bin",
-  "size": 1344352,
-  "sha256": "9bda907d396a7bf06a158a3af113b303b2e6683102e5b00d725eaf31c0e1253b",
-  "notes": "新增管理页检查更新、系统升级红点和一键升级，安装前校验固件版本、大小和 SHA-256。"
+  "version": "0.6.18",
+  "url": "https://os.zeroplusone.online/os/xiao-router-v0.6.18-s3-4mb-ota.bin",
+  "size": 1344736,
+  "sha256": "ddf42e0d7fd8adabe437a37f37da86358029633f4da5fde02031bc97b764b554",
+  "notes": "内置 GitHub 更新清单地址，首次登录管理页即可自动检查固件更新。"
 }
