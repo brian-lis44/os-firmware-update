@@ -1,9 +1,26 @@
 {
-  "schema": 1,
-  "target": "esp32s3-4mb",
-  "version": "1.0.0",
-  "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.0-s3-4mb-ota.bin",
-  "size": 1344736,
-  "sha256": "d56dc0d858fbdaaff571c79f564c7f3a1aeb09e952e88a0f40b9ae0be1bbe9b0",
-  "notes": "仅更新版本号至 1.0.0。"
+  "schema": 2,
+  "firmwares": {
+    "esp32c3-lite": {
+      "version": "1.0.1",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.1-c3lite-ota.bin",
+      "size": 1311376,
+      "sha256": "44c64583d38db32eae1250941a8f1f136015719badaa2d3ec375f628fa78af5c",
+      "notes": "支持按硬件型号自动选择对应固件，升级前校验镜像机型。"
+    },
+    "esp32s3-4mb": {
+      "version": "1.0.1",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.1-s3-4mb-ota.bin",
+      "size": 1345088,
+      "sha256": "0e191cd20659ea3c85066808324b985233760b891a0248d5ad2777feddf43a56",
+      "notes": "支持按硬件型号自动选择对应固件，升级前校验镜像机型。"
+    },
+    "esp32s3-universal": {
+      "version": "1.0.1",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.1-universal-ota.bin",
+      "size": 1327616,
+      "sha256": "5182617c2e77b44a6cb253ce8f62eb299dc69f82d91a83afa7256a8b61e6c628",
+      "notes": "支持按硬件型号自动选择对应固件，升级前校验镜像机型。"
+    }
+  }
 }
