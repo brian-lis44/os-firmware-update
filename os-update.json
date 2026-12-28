@@ -2,25 +2,25 @@
   "schema": 2,
   "firmwares": {
     "esp32c3-lite": {
-      "version": "1.0.1",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.1-c3lite-ota.bin",
-      "size": 1311376,
-      "sha256": "44c64583d38db32eae1250941a8f1f136015719badaa2d3ec375f628fa78af5c",
-      "notes": "支持按硬件型号自动选择对应固件，升级前校验镜像机型。"
+      "version": "1.0.2",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.2-c3lite-ota.bin",
+      "size": 1315360,
+      "sha256": "386293a0bc4e2dc4d85d4ac2fb0f013eacf659869f6c3b4726acd8f21a8a6eb3",
+      "notes": "最多记住 10 个上游 Wi-Fi，最近连接的网络不可用时自动尝试其他已保存网络。切换后重新检测认证门户。旧版未保留的网络需手动连接一次。"
     },
     "esp32s3-4mb": {
-      "version": "1.0.1",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.1-s3-4mb-ota.bin",
-      "size": 1345088,
-      "sha256": "0e191cd20659ea3c85066808324b985233760b891a0248d5ad2777feddf43a56",
-      "notes": "支持按硬件型号自动选择对应固件，升级前校验镜像机型。"
+      "version": "1.0.2",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.2-s3-4mb-ota.bin",
+      "size": 1348320,
+      "sha256": "b1a580082f4ca87f8b78c511652bc80a4e92c9723a0f19edd459fc0b904bf20f",
+      "notes": "最多记住 10 个上游 Wi-Fi，最近连接的网络不可用时自动尝试其他已保存网络。切换后重新检测认证门户。旧版未保留的网络需手动连接一次。"
     },
     "esp32s3-universal": {
-      "version": "1.0.1",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.1-universal-ota.bin",
-      "size": 1327616,
-      "sha256": "5182617c2e77b44a6cb253ce8f62eb299dc69f82d91a83afa7256a8b61e6c628",
-      "notes": "支持按硬件型号自动选择对应固件，升级前校验镜像机型。"
+      "version": "1.0.2",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.2-universal-ota.bin",
+      "size": 1330816,
+      "sha256": "cb1d14e80bf1089fef34ac1c424cfa58d7ce0408ada9024f7a1bd8bf91446971",
+      "notes": "最多记住 10 个上游 Wi-Fi，最近连接的网络不可用时自动尝试其他已保存网络。切换后重新检测认证门户。旧版未保留的网络需手动连接一次。"
     }
   }
 }
