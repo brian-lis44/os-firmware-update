@@ -2,25 +2,25 @@
   "schema": 2,
   "firmwares": {
     "esp32c3-lite": {
-      "version": "1.0.2",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.2-c3lite-ota.bin",
-      "size": 1315360,
-      "sha256": "386293a0bc4e2dc4d85d4ac2fb0f013eacf659869f6c3b4726acd8f21a8a6eb3",
-      "notes": "最多记住 10 个上游 Wi-Fi，最近连接的网络不可用时自动尝试其他已保存网络。切换后重新检测认证门户。旧版未保留的网络需手动连接一次。"
+      "version": "1.0.3",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.3-c3lite-ota.bin",
+      "size": 1315824,
+      "sha256": "496d1df6b6de3e5f92591776fda6edd69d6bacd8b52604cb78ab47fbaf117528",
+      "notes": "离线门户固定跳转到 https://xiaowifi.ai/，上游认证仍使用实际登录网址。内置自签名证书可能触发浏览器警告。"
     },
     "esp32s3-4mb": {
-      "version": "1.0.2",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.2-s3-4mb-ota.bin",
-      "size": 1348320,
-      "sha256": "b1a580082f4ca87f8b78c511652bc80a4e92c9723a0f19edd459fc0b904bf20f",
-      "notes": "最多记住 10 个上游 Wi-Fi，最近连接的网络不可用时自动尝试其他已保存网络。切换后重新检测认证门户。旧版未保留的网络需手动连接一次。"
+      "version": "1.0.3",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.3-s3-4mb-ota.bin",
+      "size": 1348800,
+      "sha256": "959a112131d9827c40d0bffaf467399c67c480d0a24ac6e18210cc6cdfd9ffbc",
+      "notes": "离线门户固定跳转到 https://xiaowifi.ai/，上游认证仍使用实际登录网址。内置自签名证书可能触发浏览器警告。"
     },
     "esp32s3-universal": {
-      "version": "1.0.2",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.2-universal-ota.bin",
-      "size": 1330816,
-      "sha256": "cb1d14e80bf1089fef34ac1c424cfa58d7ce0408ada9024f7a1bd8bf91446971",
-      "notes": "最多记住 10 个上游 Wi-Fi，最近连接的网络不可用时自动尝试其他已保存网络。切换后重新检测认证门户。旧版未保留的网络需手动连接一次。"
+      "version": "1.0.3",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.3-universal-ota.bin",
+      "size": 1331312,
+      "sha256": "d251288a1a8be58eb058db1e20efc96dc9d9498d59fb0a87345d8e1935f61baf",
+      "notes": "离线门户固定跳转到 https://xiaowifi.ai/，上游认证仍使用实际登录网址。内置自签名证书可能触发浏览器警告。"
     }
   }
 }
