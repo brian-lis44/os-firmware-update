@@ -2,25 +2,25 @@
   "schema": 2,
   "firmwares": {
     "esp32c3-lite": {
-      "version": "1.0.3",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.3-c3lite-ota.bin",
-      "size": 1315824,
-      "sha256": "496d1df6b6de3e5f92591776fda6edd69d6bacd8b52604cb78ab47fbaf117528",
-      "notes": "离线门户固定跳转到 https://xiaowifi.ai/，上游认证仍使用实际登录网址。内置自签名证书可能触发浏览器警告。"
+      "version": "1.0.4",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.4-c3lite-ota.bin",
+      "size": 1318752,
+      "sha256": "45d1b42c8ca1f5a70c60cf890326023c879aefd4e16ff413ae0bf62506581a67",
+      "notes": "修复默认升级清单连接超时，增加备用读取地址与自动重试。暂时断网保留更新提示，重新验证成功后才允许安装。"
     },
     "esp32s3-4mb": {
-      "version": "1.0.3",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.3-s3-4mb-ota.bin",
-      "size": 1348800,
-      "sha256": "959a112131d9827c40d0bffaf467399c67c480d0a24ac6e18210cc6cdfd9ffbc",
-      "notes": "离线门户固定跳转到 https://xiaowifi.ai/，上游认证仍使用实际登录网址。内置自签名证书可能触发浏览器警告。"
+      "version": "1.0.4",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.4-s3-4mb-ota.bin",
+      "size": 1351856,
+      "sha256": "405a1b8bc7c7e52b296a0d69cab4fa0ca94412bb0ced62dd67b2f5a127a6f37d",
+      "notes": "修复默认升级清单连接超时，增加备用读取地址与自动重试。暂时断网保留更新提示，重新验证成功后才允许安装。"
     },
     "esp32s3-universal": {
-      "version": "1.0.3",
-      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.3-universal-ota.bin",
-      "size": 1331312,
-      "sha256": "d251288a1a8be58eb058db1e20efc96dc9d9498d59fb0a87345d8e1935f61baf",
-      "notes": "离线门户固定跳转到 https://xiaowifi.ai/，上游认证仍使用实际登录网址。内置自签名证书可能触发浏览器警告。"
+      "version": "1.0.4",
+      "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.4-universal-ota.bin",
+      "size": 1334432,
+      "sha256": "55d7283110974539e2a48336c82d98f691dad61cab5e931263c81b49336c55ce",
+      "notes": "修复默认升级清单连接超时，增加备用读取地址与自动重试。暂时断网保留更新提示，重新验证成功后才允许安装。"
     }
   }
 }
