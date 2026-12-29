@@ -6,21 +6,21 @@
       "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.4-c3lite-ota.bin",
       "size": 1318752,
       "sha256": "45d1b42c8ca1f5a70c60cf890326023c879aefd4e16ff413ae0bf62506581a67",
-      "notes": "修复默认升级清单连接超时，增加备用读取地址与自动重试。暂时断网保留更新提示，重新验证成功后才允许安装。"
+      "notes": "修复已知问题"
     },
     "esp32s3-4mb": {
       "version": "1.0.4",
       "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.4-s3-4mb-ota.bin",
       "size": 1351856,
       "sha256": "405a1b8bc7c7e52b296a0d69cab4fa0ca94412bb0ced62dd67b2f5a127a6f37d",
-      "notes": "修复默认升级清单连接超时，增加备用读取地址与自动重试。暂时断网保留更新提示，重新验证成功后才允许安装。"
+      "notes": "修复已知问题"
     },
     "esp32s3-universal": {
       "version": "1.0.4",
       "url": "https://os.zeroplusone.online/os/xiao-router-v1.0.4-universal-ota.bin",
       "size": 1334432,
       "sha256": "55d7283110974539e2a48336c82d98f691dad61cab5e931263c81b49336c55ce",
-      "notes": "修复默认升级清单连接超时，增加备用读取地址与自动重试。暂时断网保留更新提示，重新验证成功后才允许安装。"
+      "notes": "修复已知问题"
     }
   }
 }
